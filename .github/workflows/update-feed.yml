@@ -18,7 +18,7 @@ jobs:
       - name: Update README with latest feed items
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: 'https://www.youtube.com/feeds/videos.xml?channel_id=https://www.youtube.com/channel/UC1Cl0FjR_0ol1-P-5Uc-mhw'
+          feed_list: 'https://www.youtube.com/feeds/videos.xml?channel_id=UC1Cl0FjR_0ol1-P-5Uc-mhw'
           max_post_count: 5
           item_template: '- [$title]($url)'
           commit_message: 'chore: update latest feed in README'
