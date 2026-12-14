@@ -1,109 +1,54 @@
-<!-- HERO SECTION -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Bioinformatics-🧬-00b4d8?style=for-the-badge&labelColor=03045e&color=00b4d8" alt="Bioinformatics Badge" />
-</p>
+<div align="center">
 
-<h1 align="center">
-  🧬 Bioinformatician | Python | AI for Genomics
-</h1>
+<!-- Опционально: баннер 1280x320 или 1500x400, загруженный в ./assets/banner.svg -->
+<!-- <img src="./assets/banner.svg" alt="Substratum Banner" width="100%" /> -->
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CodeBase73-source&show_icons=true&theme=react&hide_title=true&hide_border=true" alt="GitHub Stats" />
-</p>
+<h1>Roman Khvorov</h1>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Focus-Genomic%20Workflows%20%7C%20Automation%20%7C%20PKM-0077b6?style=for-the-badge&labelColor=000814" alt="Focus" />
-</p>
+<!-- Динамическая строка приветствия (DenverCoder1/readme-typing-svg) -->
+<a href="https://github.com/CodeBase73-source">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=680&lines=Creative-Tech+R%26D+%26+Systems+Modeling;Founder+%40+Substratum+%E2%80%94+Technology+%26+Transhumanism;2D+Editorial+Design+%7C+Spec-Driven+Workflows" alt="Typing SVG" />
+</a>
 
----
+<br/>
 
-## 👋 About me
+<!-- Рабочие кликабельные бейджи Shields.io -->
+[![Substratum YouTube](https://img.shields.io/badge/YouTube-Substratum-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@Substratum)
+[![Telegram](https://img.shields.io/badge/Telegram-Updates-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/your_channel)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Independent_R%26D-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/)
+[![GitHub](https://img.shields.io/badge/GitHub-CodeBase73--source-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/CodeBase73-source)
 
-Hi, I'm Roman — a **bioinformatics** enthusiast automating genomic data workflows with Python, Nextflow, and AI tools.
-
-- 🧬 I work with FASTQ/VCF/GFF data, turning raw reads into insights.
-- 🔬 I build reproducible pipelines for RNA-seq and genome annotation.
-- 🤖 I experiment with LLMs & ML to augment bioinformatics analysis.
-- 🗂 I care about PKM: clean research notes, reproducible scripts, and clear docs.
-
-### 🧠 Tech stack
-
-- Languages: `Python`, `R`, `Bash`
-- Bioinformatics: `BioPython`, `pandas`, `samtools` (via wrappers), `bcftools` (via wrappers)
-- Workflows & DevOps: `Nextflow`, `Docker`, `GitHub Actions`, `n8n`
-- AI & Data: `PyTorch` / `scikit-learn`, `Jupyter`, `NumPy`, `matplotlib`
-- PKM: Markdown / Obsidian-style structures for research notes
+</div>
 
 ---
 
-## 📊 GitHub stats & activity
+### Core Focus
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=CodeBase73-source&show_icons=true&theme=react&hide_title=true" alt="GitHub Stats" />
-</p>
+Independent **pro-am R&D** and science communication at the intersection of **frontier technology, transhumanism, scenario modeling, and fundamental science**. Building structured visual systems, specification-driven pipelines, and analytical tools.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeBase73-source&layout=compact&theme=react" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=CodeBase73-source&theme=react&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=CodeBase73-source&theme=algolia&no-bg=true&no-frame=true&margin-w=10" alt="Trophies" />
-</p>
+| Domain | Scope & Direction |
+| :--- | :--- |
+| **Media & Science Communication** | **Substratum** — analytical video essays on emerging technologies, transhumanism, and future scenarios (with *Living Matter* & *Life Frontiers* rubrics). |
+| **Systems & Quantitative Thinking** | Market architecture, game theory, systems dynamics, and foundational chemistry / molecular mechanisms as explanatory models. |
+| **Visual Systems & Editorial Design** | 2D sci-fi / transhumanist graphic systems, editorial layout (`InDesign`, `ExtendScript`), Figma token architectures, and scientific illustration. |
+| **Spec-Driven Engineering** | Context-driven execution (`CLAUDE.md` / SSOT specs), automated document/layout pipelines, and local AI inference workflows. |
 
 ---
 
-## 🧪 Featured bioinformatics projects
+### Selected Projects & Initiatives
 
-| Project | Description | Tech stack |
-|--------|-------------|-----------|
-| [fastq-qc-pipeline](https://github.com/CodeBase73-source/fastq-qc-pipeline) | Automated FASTQ QC with FastQC & MultiQC; one command to generate clean HTML reports. | Python, Bash, Docker, FastQC, MultiQC |
-| [nextflow-rnaseq-workflow](https://github.com/CodeBase73-source/nextflow-rnaseq-workflow) | Reproducible RNA-seq pipeline from FASTQ to differential expression tables. | Nextflow, Docker, R, DESeq2 |
-| [genome-annotation-helpers](https://github.com/CodeBase73-source/genome-annotation-helpers) | Utilities for parsing GFF/GTF and building gene-level summaries and feature tables. | Python, BioPython, pandas |
-| [proteomics-ml-classifier](https://github.com/CodeBase73-source/proteomics-ml-classifier) | ML models for proteomics spectra classification, with reproducible notebooks. | Python, scikit-learn, PyTorch |
-| [bioinfo-n8n-automation](https://github.com/CodeBase73-source/bioinfo-n8n-automation) | n8n workflows for automating reporting, notifications, and syncing results. | n8n, REST APIs, Markdown |
-| [ai-genomic-notes-pkm](https://github.com/CodeBase73-source/ai-genomic-notes-pkm) | AI-assisted PKM setup for genomic research notes and experiment tracking. | Obsidian-style Markdown, Python, LLM APIs |
+| Project | Role & Description | Status |
+| :--- | :--- | :--- |
+| **Substratum** | English-language YouTube channel & multi-platform ecosystem exploring technological trajectories, biological limits, and future modeling. | `Active` |
+| **Flawed Beginnings** | Collaborative hard sci-fi / biopunk worldbuilding (*Photonozoa*) — visual direction, lore architecture, and concept development. | `In Development` |
+| **Design & Spec Pipelines** | Automated editorial layout generation and Single Source of Truth (SSOT) design specifications for visual and media production. | `Ongoing` |
 
 ---
 
-## 🧬 Skills & tools
+### Stack & Toolchain
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-4.x-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/BioPython-ready-009688?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Nextflow-workflows-3AA365?style=for-the-badge&logo=nextflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-containers-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI-LLMs%20%7C%20ML-8E2DE2?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/PKM-Markdown%20%7C%20Obsidian-6c757d?style=for-the-badge" />
-</p>
-
----
-
-## 🔁 Automation & workflows
-
-- 🧱 I design modular pipelines (CLI + config) to make analysis repeatable.
-- ⚙️ I use GitHub Actions / n8n to automate routine reporting and data sync.
-- 📦 I prefer containerized environments (Docker) for reproducibility.
-- 🧮 I try to keep analysis explained in human-readable Markdown + notebooks.
-
----
-
-## 📫 Contact
-
-- Telegram: [@CodeBase73-source](https://t.me/CodeBase73-source)
-- Email: hvorovroman73@gmail.com
-- ORCID: [0000-0000-0000-0000](https://orcid.org/0000-0000-0000-0000)
-- LinkedIn: [Roman Khvorov](https://www.linkedin.com/in/your-profile/)
-
----
-
-<p align="center">
-  <sub>Always happy to discuss bioinformatics, automation, and AI for genomics. Feel free to open an issue or reach out. 🔬</sub>
-</p>
+```text
+Architecture & Specs  ──▶  Markdown (SSOT) · Git · Figma · Spec-Driven Execution
+Visual & Editorial    ──▶  Adobe InDesign · ExtendScript · Photoshop · Illustrator
+Local AI & Audio      ──▶  Ollama · Kokoro TTS (GPU) · WeftCut · Tesseract
+Languages & Scripting ──▶  Python · JavaScript (ExtendScript) · HTML/CSS
