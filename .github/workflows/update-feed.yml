@@ -1,26 +1,24 @@
-name: Generate GitHub Metrics
+name: Update Releases & Feed
 
 on:
   schedule:
-    - cron: '0 7 * * 1'
+    - cron: '0 6 * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  metrics:
+  update-readme:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate metrics SVG
-        uses: lowlighter/metrics@latest
+      - name: Update README with latest feed items
+        uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          filename: metrics.svg
-          token: ${{ secrets.METRICS_TOKEN }}
-          base: header, repositories
-          plugin_projects: yes
-          plugin_projects_limit: 4
-          config_timezone: Europe/Moscow
+          feed_list: 'https://www.youtube.com/feeds/videos.xml?channel_id=https://www.youtube.com/channel/UC1Cl0FjR_0ol1-P-5Uc-mhw'
+          max_post_count: 5
+          item_template: '- [$title]($url)'
+          commit_message: 'chore: update latest feed in README'
